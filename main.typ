@@ -25,7 +25,7 @@ $
   T h = integral_0^infinity i planck partial / (partial t) ket(V_10 dot K(t))  dif t
 $
 
-abstract: [in the formul above we can sure notice the elegance and the delight if this definition of the Thevenin, where V_10 is the voltage coming from the generator after 10 seconds and K(t) represents the lunar phase according to the liturgic calendar of 1967. The importance of the Thevenin is that even while we speak the are billions, quadrillions, gazillions of Thevenins travelling around us]
+In the formul above we can sure notice the elegance and the delight if this definition of the Thevenin, where V_10 is the voltage coming from the generator after 10 seconds and K(t) represents the lunar phase according to the liturgic calendar of 1967. The importance of the Thevenin is that even while we speak the are billions, quadrillions, gazillions of Thevenins travelling around us
 
 == Subsection
 
