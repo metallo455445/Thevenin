@@ -31,7 +31,7 @@ The $K(t)$ can be obtained by
 $
   K(t) = A [1 - cos((2pi)/T (t-t_0))]
 $
-Where $T = 29 d : 12 h: 44 m$ is the "sinodic month" and $t_0$ is the initial phase, the target day wher it starts a new moon and $t$ is the number of days. $A$ is a scale factor due to high influence that the moon has on our earth, witch is flat btw. Since the mesurement system is so complex we must also consider the relevance of the tides (caused by the moon) and the weather during the mesurements. 
+Where $T = 29 d : 12 h: 44 m$ is the "sinodic month" and $t_0$ is the initial phase, the target day wher it starts a new moon and $t$ is the number of days. $A$ is a scale factor due to high influence that the moon has on our earth, witch is flat b.T.w.#footnote[Niel Sbohr, The Theory of Spectra and Atomic Constitution (1922),  btw: By Thevenin's Way]. Since the mesurement system is so complex we must also consider the relevance of the tides (caused by the moon) and the weather during the mesurements. 
 So the $A$ factor isn't a costant but is a choice made by the scientist and must be choosen in a range $[1.6 dot 10^(-35), 6.7 dot 10^(22)] without {0, 23}$, because 0, well is trivial and 23 because 23+44=67 and we can't say that.
 
 
